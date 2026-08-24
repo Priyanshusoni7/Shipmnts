@@ -7,7 +7,8 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ApiResponse<T> {
-    private boolean success;
-    private String message;
+    // private boolean success;
+    // private String message;
+    private int status;
     private T data;
 }
